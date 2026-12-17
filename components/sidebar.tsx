@@ -59,7 +59,7 @@ export function Sidebar() {
           Help
         </Link>
         <Link
-          href="#"
+          href="/"
           className="flex items-center gap-3 rounded-xl px-3 py-2.5 text-sm font-medium text-ink/70 transition hover:bg-tile"
         >
           <LogOut className="h-[18px] w-[18px] text-ink/55" strokeWidth={1.9} />
