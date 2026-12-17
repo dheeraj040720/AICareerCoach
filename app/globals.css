@@ -1,0 +1,59 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-inter: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-display: "Space Grotesk", "Inter", system-ui, sans-serif;
+}
+
+@layer base {
+  * {
+    @apply border-ink/10;
+  }
+
+  html,
+  body {
+    @apply h-full;
+  }
+
+  body {
+    @apply bg-canvas text-ink font-sans antialiased;
+  }
+
+  ::selection {
+    @apply bg-teal/20;
+  }
+}
+
+@layer components {
+  /* Section titles in the mockups are heavy, uppercase and tightly tracked. */
+  .display {
+    @apply font-display font-bold uppercase tracking-tight;
+  }
+
+  .surface {
+    @apply rounded-card border border-ink/10 bg-white shadow-card;
+  }
+
+  .field-focus {
+    @apply outline-none ring-2 ring-teal/40 ring-offset-0;
+  }
+}
+
+/* Slim, unobtrusive scrollbars keep the panels feeling like an app shell. */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: rgba(27, 43, 75, 0.16);
+  border-radius: 999px;
+  border: 3px solid transparent;
+  background-clip: content-box;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background-color: rgba(27, 43, 75, 0.28);
+}
