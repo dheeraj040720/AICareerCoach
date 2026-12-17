@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200" role="img" aria-label="Illustrated portrait of Alex Johnson">
+  <defs>
+    <clipPath id="avatarClip">
+      <circle cx="100" cy="100" r="100" />
+    </clipPath>
+  </defs>
+  <g clip-path="url(#avatarClip)">
+    <circle cx="100" cy="100" r="100" fill="#8FB7B3" />
+
+    <!-- neck -->
+    <rect x="87" y="114" width="26" height="48" rx="13" fill="#EDB98E" />
+
+    <!-- head -->
+    <ellipse cx="100" cy="92" rx="38" ry="45" fill="#F6CBA6" />
+
+    <!-- ears -->
+    <ellipse cx="61" cy="98" rx="7" ry="11" fill="#F1C29B" />
+    <ellipse cx="139" cy="98" rx="7" ry="11" fill="#F1C29B" />
+
+    <!-- hair -->
+    <path
+      d="M61 88 C57 54 76 35 100 35 C125 35 143 54 139 88 C138 72 134 67 128 65 C120 54 96 55 88 65 C78 63 65 69 61 88 Z"
+      fill="#A8531B"
+    />
+    <path d="M83 52 C95 43 116 45 127 57 C118 50 102 48 94 55 C89 52 85 51 83 52 Z" fill="#8F4314" />
+
+    <!-- eyebrows -->
+    <path d="M72 72 Q82 67 92 72" stroke="#8F4314" stroke-width="4" stroke-linecap="round" fill="none" />
+    <path d="M108 72 Q118 67 128 72" stroke="#8F4314" stroke-width="4" stroke-linecap="round" fill="none" />
+
+    <!-- eyes -->
+    <ellipse cx="83" cy="90" rx="4.6" ry="4.6" fill="#5E3312" />
+    <ellipse cx="117" cy="90" rx="4.6" ry="4.6" fill="#5E3312" />
+    <circle cx="84.6" cy="88.4" r="1.4" fill="#FFFFFF" />
+    <circle cx="118.6" cy="88.4" r="1.4" fill="#FFFFFF" />
+
+    <!-- nose -->
+    <path d="M100 94 Q97 104 103 106" stroke="#E1A87E" stroke-width="3" stroke-linecap="round" fill="none" />
+
+    <!-- mouth -->
+    <path d="M90 116 Q100 124 110 116" stroke="#C67B57" stroke-width="3.2" stroke-linecap="round" fill="none" />
+
+    <!-- glasses -->
+    <rect x="66" y="78" width="31" height="25" rx="11" fill="none" stroke="#181818" stroke-width="5" />
+    <rect x="103" y="78" width="31" height="25" rx="11" fill="none" stroke="#181818" stroke-width="5" />
+    <line x1="97" y1="88" x2="103" y2="88" stroke="#181818" stroke-width="5" />
+    <line x1="66" y1="87" x2="53" y2="91" stroke="#181818" stroke-width="5" stroke-linecap="round" />
+    <line x1="134" y1="87" x2="147" y2="91" stroke="#181818" stroke-width="5" stroke-linecap="round" />
+
+    <!-- shirt -->
+    <path d="M24 200 C24 158 56 148 100 148 C144 148 176 158 176 200 Z" fill="#101010" />
+  </g>
+</svg>

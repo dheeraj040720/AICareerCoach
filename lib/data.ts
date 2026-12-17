@@ -24,8 +24,7 @@ export const user = {
   firstName: "Alex",
   plan: "Intermediate",
   careerPath: "Product Design",
-  avatar:
-    "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=professional%20corporate%20headshot%20of%20a%20confident%20smiling%20young%20man%20in%20a%20navy%20suit%2C%20clean%20studio%20lighting%2C%20soft%20neutral%20grey%20background%2C%20sharp%20focus&image_size=square",
+  avatar: "/avatar.svg",
 };
 
 export const resumeMeta = {
